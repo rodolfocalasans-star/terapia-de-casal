@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terapia de Casal em GoiÃ¢nia | Rodolfo Calazans â Psicoterapeuta</title>
+  <meta name="description" content="Terapia de Casal presencial em GoiÃ¢nia e online para todo o Brasil. Especialista em comunicaÃ§Ã£o, crise conjugal e reconexÃ£o emocional. Agende sua sessÃ£o." />
+
+  <!-- Google tag (gtag.js) â SUBSTITUIR AW-XXXXXXXXXX pelo ID real -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-XXXXXXXXXX');
+  </script> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --preto:   #0A0A0A;
+      --dourado: #C5A059;
+      --musgo:   #1B2E25;
+      --cinza:   #8A8A8A;
+      --off:     #F5F3EF;
+      --branco:  #FFFFFF;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--preto);
+      color: var(--branco);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* âââ HEADER âââ */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 32px;
+      background: rgba(10,10,10,0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(197,160,89,0.15);
+    }
+
+    .logo {
+      font-family: 'Cinzel', serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--dourado);
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    .cta-header {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--preto);
+      background: var(--dourado);
+      padding: 10px 22px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .cta-header:hover { opacity: 0.85; }
+
+    /* âââ HERO âââ */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 120px 32px 80px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--dourado);
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(32px, 5.5vw, 60px);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--branco);
+      margin-bottom: 24px;
+      max-width: 680px;
+    }
+
+    .hero h1 em {
+      color: var(--dourado);
+      font-style: normal;
+    }
+
+    .hero p {
+      font-size: 17px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.72);
+      max-width: 520px;
+      margin-bottom: 48px;
+      line-height: 1.75;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--preto);
+      background: var(--dourado);
+      padding: 16px 36px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .btn-primary:hover { opacity: 0.85; }
+
+    .btn-secondary {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,0.25);
+      padding-bottom: 2px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .btn-secondary:hover { color: var(--dourado); border-color: var(--dourado); }
+
+    .hero-divider {
+      width: 48px;
+      height: 1px;
+      background: var(--dourado);
+      margin: 60px 0 0;
+      opacity: 0.5;
+    }
+
+    /* âââ SECTION BASE âââ */
+    section { padding: 96px 32px; }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .section-tag {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--dourado);
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(24px, 3.5vw, 38px);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--branco);
+      margin-bottom: 24px;
+    }
+
+    .section-title em {
+      color: var(--dourado);
+      font-style: normal;
+    }
+
+    .section-body {
+      font-size: 16px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.8;
+      max-width: 600px;
+    }
+
+    /* âââ DIAGNÃSTICO âââ */
+    .diagnostico { background: #111; }
+
+    .diagnostico-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-top: 56px;
+    }
+
+    .diag-item {
+      padding: 36px 32px;
+      background: #0D0D0D;
+      border-top: 2px solid transparent;
+      transition: border-color 0.2s;
+    }
+    .diag-item:hover { border-color: var(--dourado); }
+
+    .diag-num {
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      color: var(--dourado);
+      opacity: 0.6;
+      margin-bottom: 16px;
+    }
+
+    .diag-item h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--branco);
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .diag-item p {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.7;
+    }
+
+    /* âââ COMO FUNCIONA âââ */
+    .processo { background: var(--musgo); }
+
+    .processo .section-title,
+    .processo .section-tag { color: var(--dourado); }
+
+    .processo .section-body { color: rgba(255,255,255,0.75); }
+
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 56px;
+      border-left: 1px solid rgba(197,160,89,0.3);
+      padding-left: 32px;
+    }
+
+    .step {
+      position: relative;
+      padding-bottom: 44px;
+    }
+    .step:last-child { padding-bottom: 0; }
+
+    .step::before {
+      content: '';
+      position: absolute;
+      left: -38px;
+      top: 4px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--dourado);
+    }
+
+    .step-num {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(197,160,89,0.6);
+      margin-bottom: 8px;
+    }
+
+    .step h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--branco);
+      margin-bottom: 8px;
+    }
+
+    .step p {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.65);
+      max-width: 480px;
+      line-height: 1.75;
+    }
+
+    /* âââ SOBRE âââ */
+    .sobre { background: var(--preto); }
+
+    .sobre-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .sobre-foto {
+      aspect-ratio: 3/4;
+      background: #1a1a1a;
+      border: 1px solid rgba(197,160,89,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(197,160,89,0.3);
+      font-size: 12px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      font-family: 'Cinzel', serif;
+    }
+
+    .sobre-content .section-body {
+      margin-bottom: 20px;
+    }
+
+    .sobre-content .section-body + .section-body {
+      margin-top: 0;
+    }
+
+    .credenciais {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 36px;
+    }
+
+    .credencial {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 13px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.55);
+    }
+
+    .credencial::before {
+      content: 'â';
+      color: var(--dourado);
+      flex-shrink: 0;
+    }
+
+    /* âââ CTA FINAL âââ */
+    .cta-section {
+      background: var(--dourado);
+      text-align: center;
+      padding: 96px 32px;
+    }
+
+    .cta-section .section-tag { color: rgba(10,10,10,0.5); }
+
+    .cta-section .section-title {
+      color: var(--preto);
+      max-width: 560px;
+      margin: 0 auto 24px;
+    }
+
+    .cta-section .section-title em { color: var(--musgo); }
+
+    .cta-section p {
+      font-size: 15px;
+      font-weight: 400;
+      color: rgba(10,10,10,0.65);
+      max-width: 440px;
+      margin: 0 auto 48px;
+      line-height: 1.75;
+    }
+
+    .btn-dark {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--branco);
+      background: var(--preto);
+      padding: 18px 44px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .btn-dark:hover { opacity: 0.85; }
+
+    /* âââ FOOTER âââ */
+    footer {
+      background: #050505;
+      padding: 48px 32px;
+      text-align: center;
+      border-top: 1px solid rgba(197,160,89,0.1);
+    }
+
+    footer .logo { display: block; margin-bottom: 16px; font-size: 13px; }
+
+    footer p {
+      font-size: 12px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 0.05em;
+    }
+
+    /* âââ WHATSAPP FLOAT âââ */
+    .wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: var(--branco);
+      text-decoration: none;
+      padding: 14px 22px 14px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .wa-float:hover { transform: translateY(-2px); opacity: 0.95; }
+
+    .wa-float svg { width: 20px; height: 20px; fill: white; flex-shrink: 0; }
+
+    /* âââ RESPONSIVE âââ */
+    @media (max-width: 680px) {
+      header { padding: 16px 20px; }
+      .logo { font-size: 13px; }
+      .cta-header { padding: 9px 16px; font-size: 11px; }
+
+      .hero { padding: 100px 20px 60px; }
+      section { padding: 72px 20px; }
+
+      .diagnostico-grid { grid-template-columns: 1fr; }
+      .sobre-inner { grid-template-columns: 1fr; }
+      .sobre-foto { display: none; }
+
+      .steps { padding-left: 24px; }
+      .step::before { left: -30px; }
+
+      .wa-float { bottom: 20px; right: 20px; padding: 13px 18px 13px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a class="logo" href="#">Rodolfo Calazans</a>
+    <a class="cta-header" href="https://wa.me/5527981466740?text=OlÃ¡%2C%20gostaria%20de%20agendar%20uma%20sessÃ£o%20de%20terapia%20de%20casal." target="_blank" rel="noopener">Agendar sessÃ£o</a>
+  </header>
+
+  <!-- HERO -->
+  <section style="padding:0;">
+    <div class="hero">
+      <span class="hero-tag">Psicoterapeuta Â· GoiÃ¢nia &amp; Online</span>
+      <h1>Quando o casal repete<br><em>o mesmo conflito</em><br>sem sair do lugar.</h1>
+      <p>Terapia de casal nÃ£o Ã© sobre quem tem razÃ£o. Ã sobre entender o padrÃ£o que os dois criaram â e reconstruir a comunicaÃ§Ã£o com clareza, sem looping emocional.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="https://wa.me/5527981466740?text=OlÃ¡%2C%20gostaria%20de%20agendar%20uma%20sessÃ£o%20de%20terapia%20de%20casal." target="_blank" rel="noopener">Agendar primeira sessÃ£o</a>
+        <a class="btn-secondary" href="#como-funciona">Como funciona</a>
+      </div>
+      <div class="hero-divider"></div>
+    </div>
+  </section>
+
+  <!-- DIAGNÃSTICO -->
+  <section class="diagnostico">
+    <div class="container">
+      <span class="section-tag">VocÃª se identifica?</span>
+      <h2 class="section-title">O padrÃ£o que mais<br><em>desgasta o casal</em></h2>
+      <p class="section-body">NÃ£o Ã© a briga em si. Ã a sensaÃ§Ã£o de que, independente do assunto, o resultado Ã© sempre o mesmo â distanciamento, silÃªncio ou explosÃ£o.</p>
+
+      <div class="diagnostico-grid">
+        <div class="diag-item">
+          <div class="diag-num">01</div>
+          <h3>O mesmo conflito em looping</h3>
+          <p>Discutem sobre dinheiro, filhos, afeto â mas o sentimento Ã© idÃªntico toda vez. A briga muda, o padrÃ£o nÃ£o.</p>
+        </div>
+        <div class="diag-item">
+          <div class="diag-num">02</div>
+          <h3>ComunicaÃ§Ã£o que virou campo minado</h3>
+          <p>Qualquer assunto difÃ­cil termina em defesa, ataque ou silÃªncio. NinguÃ©m se sente ouvido de verdade.</p>
+        </div>
+        <div class="diag-item">
+          <div class="diag-num">03</div>
+          <h3>Distanciamento emocional crescente</h3>
+          <p>EstÃ£o juntos fisicamente, mas hÃ¡ uma distÃ¢ncia que nenhum dos dois sabe como atravessar.</p>
+        </div>
+        <div class="diag-item">
+          <div class="diag-num">04</div>
+          <h3>DÃºvida sobre continuar ou separar</h3>
+          <p>HÃ¡ amor, mas tambÃ©m exaustÃ£o. E a ambivalÃªncia paralisante de nÃ£o saber o que quer de verdade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="processo" id="como-funciona">
+    <div class="container">
+      <span class="section-tag">O processo terapÃªutico</span>
+      <h2 class="section-title">Como acontece<br><em>a terapia de casal</em></h2>
+      <p class="section-body">Um processo estruturado â nÃ£o uma conversa aleatÃ³ria. Cada etapa tem uma funÃ§Ã£o dentro da mudanÃ§a que o casal precisa atravessar.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">Etapa 01</div>
+          <h3>Anamnese individual</h3>
+          <p>Cada parceiro passa por uma sessÃ£o individual antes de comeÃ§ar juntos. O objetivo Ã© entender a histÃ³ria de cada um sem a presenÃ§a do outro.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">Etapa 02</div>
+          <h3>Leitura dos padrÃµes do casal</h3>
+          <p>Com base nas anamneses, identifico os padrÃµes relacionais, os gatilhos recorrentes e o que cada um traz inconscientemente para o vÃ­nculo.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">Etapa 03</div>
+          <h3>SessÃµes conjuntas com estrutura</h3>
+          <p>As sessÃµes nÃ£o sÃ£o mediaÃ§Ã£o de briga â sÃ£o trabalho clÃ­nico orientado por hipÃ³teses e ferramentas prÃ¡ticas de reorganizaÃ§Ã£o emocional.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">Etapa 04</div>
+          <h3>Autonomia, nÃ£o dependÃªncia</h3>
+          <p>O objetivo Ã© que o casal desenvolva recursos prÃ³prios. Terapia que forma dependÃªncia nÃ£o Ã© terapia â Ã© transferÃªncia de problema.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre">
+    <div class="container">
+      <div class="sobre-inner">
+        <div class="sobre-foto">Foto</div>
+        <div class="sobre-content">
+          <span class="section-tag">Quem conduz o processo</span>
+          <h2 class="section-title">Rodolfo<br><em>Calazans</em></h2>
+          <p class="section-body">Psicoterapeuta especialista em vÃ­nculos, ansiedade e autonomia emocional. Atendo presencialmente em GoiÃ¢nia â GO, e online para todo o Brasil e brasileiros nos EUA.</p>
+          <p class="section-body" style="margin-top:16px;">Minha abordagem une profundidade psicanalÃ­tica com ferramentas prÃ¡ticas. NÃ£o formo dependÃªncia â formo clareza.</p>
+          <div class="credenciais">
+            <span class="credencial">Especialista em terapia de casal e relacionamentos</span>
+            <span class="credencial">Atendimento presencial â GoiÃ¢nia, Setor Oeste</span>
+            <span class="credencial">Atendimento online â Brasil e EUA (PT-BR)</span>
+            <span class="credencial">Foco em comunicaÃ§Ã£o, crise e reconexÃ£o emocional</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-section">
+    <div class="container">
+      <span class="section-tag">PrÃ³ximo passo</span>
+      <h2 class="section-title">O primeiro contato<br>nÃ£o exige <em>coragem</em> â<br>exige decisÃ£o.</h2>
+      <p>Entre em contato pelo WhatsApp. Sem burocracia. VocÃª explica a situaÃ§Ã£o brevemente e agendamos a primeira sessÃ£o.</p>
+      <a class="btn-dark" href="https://wa.me/5527981466740?text=OlÃ¡%2C%20vim%20pelo%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20terapia%20de%20casal." target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a class="logo" href="#">Rodolfo Calazans</a>
+    <p>Psicoterapeuta Â· CRP registrado Â· GoiÃ¢nia â GO</p>
+    <p style="margin-top:8px;">Â© 2026 Rodolfo Calazans. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a class="wa-float" href="https://wa.me/5527981466740?text=OlÃ¡%2C%20vim%20pelo%20Google%20e%20gostaria%20de%20agendar%20uma%20sessÃ£o%20de%20terapia%20de%20casal." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Falar pelo WhatsApp
+  </a>
+
+</body>
+</html>
